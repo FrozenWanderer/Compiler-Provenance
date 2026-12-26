@@ -11,7 +11,7 @@ This was a group project. The full write-up, with authors and references, is in 
 
 ## Results
 
-Scores on the held-out test set of 194 binaries, taken from the notebook outputs. The best model by macro F1 is shown for each case.
+Scores on the held-out test set of 194 binaries. The best model by macro F1 is shown for each case.
 
 | Predicting | Features | Best model | Accuracy | Macro F1 |
 |---|---|---|---|---|
