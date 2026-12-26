@@ -30,13 +30,6 @@ Identifying the compiler is close to solved on this dataset. The optimization le
 - **There is one small test split.** The scores have no error bars, and differences of a few binaries mean little.
 - **The scope is narrow.** The data covers four compilers from around 2004 to 2014, x86 only, and two optimization levels.
 
-### Corrections to the report
-
-- The neural network "accuracy" of 92 to 93% is really the F1 score of the O2 class, because the notebook tracks F1 instead of accuracy. The confusion matrices give 84.0 to 86.1%.
-- SMOTE did not improve all classifiers. On disassembly features it helped the SVM and the neural network, left Logistic Regression unchanged and lowered the other three. On string features it changed nothing.
-- The Decision Tree on string features scores 99.5% in the notebook, not 100%.
-- The notebook uses 969 binaries, not all 1,177 in BinComp.
-
 ## Data
 
 The binaries come from the [BinComp dataset](https://github.com/BinSigma/BinComp) (Rahimian et al., 2015): Google Code Jam solutions, student projects and a few open-source programs.
