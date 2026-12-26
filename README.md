@@ -26,8 +26,6 @@ Identifying the compiler is close to solved on this dataset. The optimization le
 ### Limitations
 
 - **Many O0 and O2 files in the dataset are identical.** BinComp has 186 sets of byte-identical files in which some names are marked O2 and others are not, 404 of its 1,177 binaries. This includes 90 of the 91 ICC pairs, where the O0 and O2 files should differ. No model can separate identical files, which probably explains much of the weak optimization result.
-- **Repeated programs can inflate the compiler scores.** The random split can put copies or other builds of one program in both training and test. `evaluate.py` avoids this.
-- **There is one small test split.** The scores have no error bars, and differences of a few binaries mean little.
 - **The scope is narrow.** The data covers four compilers from around 2004 to 2014, x86 only, and two optimization levels.
 
 ## Data
